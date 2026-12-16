@@ -1,6 +1,6 @@
 # نظام إدارة المطاعم — Restaurant MS
 
-نظام إدارة مطاعم متكامل مبني بـ **Laravel 12 + Livewire 3 + PostgreSQL/SQLite**، بواجهة عربية RTL كاملة. يغطي كل عمليات المطعم: نقطة البيع، الصالة، المطبخ، المخزون، المشتريات، التوصيل، الورديات، التقارير، والمزامنة السحابية.
+نظام إدارة مطاعم متكامل مبني بـ **Laravel 13 + Livewire 3 + PostgreSQL/SQLite**، بواجهة عربية RTL كاملة. يغطي كل عمليات المطعم: نقطة البيع، الصالة، المطبخ، المخزون، المشتريات، التوصيل، الورديات، التقارير، والمزامنة السحابية.
 
 > الكود المصدري: [saqrharrash/restaurant-ms](https://github.com/saqrharrash/restaurant-ms) (Private)
 
@@ -100,7 +100,7 @@
 
 ## التقنيات
 
-- **Backend:** Laravel 12, PHP 8.4
+- **Backend:** Laravel 13, PHP 8.4
 - **Frontend:** Livewire 3, Tailwind CSS, Vite
 - **Database:** PostgreSQL (إنتاج) / SQLite (تطوير)
 - **Tests:** PHPUnit — 80 اختبارًا / 379 تأكيدًا
