@@ -94,3 +94,16 @@
 - [تحليل النظام الكامل](https://github.com/saqrharrash/restaurant-ms) — `Restaurant_Management_System_Full_Analysis_AR.md`
 - [خطة التنفيذ](https://github.com/saqrharrash/restaurant-ms) — `IMPLEMENTATION_PLAN_AR.md`
 - [تقرير UAT](https://github.com/saqrharrash/restaurant-ms) — `docs/UAT_REPORT_AR.md`
+
+
+---
+
+<div dir="rtl">
+
+## 🔗 المعرض الرقمي الكامل
+
+هذا المشروع جزء من معرض **صقر هراش** للأنظمة الرقمية — استعرض المزيد من الأنظمة والمشاريع مع صور تفصيلية وروابط تجريبية:
+
+**[srhdeveloper.vercel.app — معرض الأنظمة الرقمية](https://srhdeveloper.vercel.app)**
+
+</div>
